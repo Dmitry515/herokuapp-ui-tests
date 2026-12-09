@@ -1,0 +1,34 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite1" verbose="1">
+    <test name="Basic Authorization Tests" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.LoginTests"/>
+        </classes>
+    </test>
+    <test name="Alerts Tests" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.AlertsTests"/>
+        </classes>
+    </test>
+    <test name="Windows Tests" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.WindowsTests"/>
+        </classes>
+    </test>
+    <test name="IFrame Tests" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.IFrameTests"/>
+        </classes>
+    </test>
+    <test name="Hovers Tests" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.HoversTests"/>
+        </classes>
+    </test>
+    <test name="Slider Test" enabled="true">
+        <classes>
+            <class name="by.qatests.herokuapp.tests.SliderTests"/>
+        </classes>
+    </test>
+</suite>
