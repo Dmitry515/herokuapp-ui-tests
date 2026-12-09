@@ -12,7 +12,7 @@ Automated UI tests built from scratch using **Java**, **Selenium WebDriver**, **
 ## Architecture & Design Patterns
 * **Page Object Model (POM):** Separation of page locators, actions, and test logic.
 * **Custom Element Wrappers:** Abstraction over standard `WebElement` (`Button`, `TextInput`, `Label`, `Container`, `Slider`, etc.) with built-in explicit waits and logging.
-* **Singleton Pattern:** Thread-safe WebDriver lifecycle management (`DriverSingleton`).
+* **Singleton Pattern:** Centralized WebDriver lifecycle management with lazy initialization (`DriverSingleton`).
 * **Factory Pattern:** Cross-browser driver initialization (`BrowserFactory`).
 * **Data-Driven Testing:** Parameterized tests using TestNG `@DataProvider` and external `.properties` configurations.
 
