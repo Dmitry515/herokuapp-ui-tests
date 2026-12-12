@@ -5,3 +5,5 @@
 # Package Files
 target/
 *.log
+allure-results/
+.allure/
