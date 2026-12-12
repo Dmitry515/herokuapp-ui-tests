@@ -8,6 +8,7 @@ Automated UI tests built from scratch using **Java**, **Selenium WebDriver**, **
 * **Test Runner:** TestNG
 * **Build Tool:** Maven
 * **Logging:** Log4j
+* **Reporting:** Allure Report
 
 ## Architecture & Design Patterns
 * **Page Object Model (POM):** Separation of page locators, actions, and test logic.
@@ -28,4 +29,8 @@ Automated UI tests built from scratch using **Java**, **Selenium WebDriver**, **
 Run the full test suite via Maven from the project root:
 ```bash
 mvn clean test -Denv=config -Dtestdata=data
+```
+Generate and open Allure report:
+```bash
+mvn allure:serve
 ```
